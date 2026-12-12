@@ -549,7 +549,7 @@ After completing this project, the following skills have been practiced:
 
 ## 👨‍💻 Author
 
-**Name:** [Your Name]
+**Name:**Md. Mohib Hasan
 
 **Department:** Information and Communication Technology (ICT)
 
